@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Privacy policy of the Yakıt Hesabı app.">
+<title>Yakıt Hesabı Privacy Policy</title>
+<style>
+/* One reading column; the app's own greens, the phone's system typeface. */
+:root {
+  --ground: #F4F6F2; --paper: #FFFFFF; --ink: #17342A; --muted: #5E6B63; --line: #DCE3D8;
+  --green: #22674D; --deep: #163E2E; --lime: #DBED9B; --on-deep: #D3DED5;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --ground: #0F1A15; --paper: #16241D; --ink: #E5EEE7; --muted: #9DAEA3; --line: #284034;
+  --green: #8FD1A9; --deep: #1D3A2D; --lime: #DBED9B; --on-deep: #C4D3C8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --ground: #0F1A15; --paper: #16241D; --ink: #E5EEE7; --muted: #9DAEA3; --line: #284034;
+  --green: #8FD1A9; --deep: #1D3A2D; --lime: #DBED9B; --on-deep: #C4D3C8; color-scheme: dark }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--font); font-size: 1rem; line-height: 1.65; padding-inline: 16px }
+main { max-width: 42rem; margin: 0 auto; padding-block: 2.5rem 3rem; display: grid; gap: 2rem }
+header { display: grid; gap: .75rem }
+.mark { display: flex; align-items: center; gap: .6rem; font-weight: 800; letter-spacing: -.02em; font-size: 1.15rem }
+.mark span { color: var(--green) }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; letter-spacing: -.03em; text-wrap: balance }
+.meta { margin: 0; color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums }
+.summary { background: var(--deep); color: var(--on-deep); border-radius: 1.25rem; padding: 1.5rem; display: grid; gap: .5rem }
+.summary h2 { margin: 0; color: var(--lime); font-size: .75rem; letter-spacing: .14em; text-transform: uppercase }
+.summary p { margin: 0; font-size: 1.1rem; line-height: 1.6; color: #FFFFFF }
+nav ol { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .4rem }
+nav a { display: inline-block; padding: .3rem .7rem; border: 1px solid var(--line); border-radius: 999px; color: var(--green); text-decoration: none; font-size: .85rem; background: var(--paper) }
+nav a:hover, nav a:focus-visible { border-color: var(--green) }
+section { display: grid; gap: .6rem; scroll-margin-top: 1rem }
+h2 { margin: 0; font-size: 1.2rem; letter-spacing: -.01em; text-wrap: balance }
+p { margin: 0; max-width: 65ch }
+ul { margin: 0; padding-left: 1.2rem; display: grid; gap: .45rem; max-width: 65ch }
+li::marker { color: var(--green) }
+.contact { font-weight: 600; user-select: all; overflow-wrap: anywhere }
+.english { border-top: 1px solid var(--line); padding-top: 1.5rem; display: grid; gap: .5rem; color: var(--muted) }
+.english h2 { color: var(--ink); font-size: 1rem }
+.languages { margin: 0; display: flex; gap: .75rem; font-size: .9rem }
+.languages a { color: var(--green) }
+.languages [aria-current] { color: var(--ink); font-weight: 700; text-decoration: none }
+footer { color: var(--muted); font-size: .85rem }
+a:focus-visible { outline: 2px solid var(--green); outline-offset: 2px }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="mark"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#163E2E"/><path d="M14 5c3.6 4.6 6 8 6 11a6 6 0 0 1-12 0c0-3 2.4-6.4 6-11z" fill="#DBED9B"/></svg><div>yakıt<span>hesabı</span></div></div>
+  <p class="languages"><a href="../" hreflang="tr" lang="tr">Türkçe</a><a href="./" hreflang="en" lang="en" aria-current="page">English</a><a href="../de/" hreflang="de" lang="de">Deutsch</a></p>
+  <h1>Privacy policy</h1>
+  <p class="meta">Last updated: 5 December 2026 · App version 0.16.0 · Android</p>
+</header>
+<div class="summary"><h2>In short</h2><p>Yakıt Hesabı shows no ads. Vehicle, fill-up, charging, expense and trip records are stored on your phone; if you wish, you can upload a backup to your Google Drive account. Your records are not sent to the developer. The diagnostic and usage metrics of the Android photo reader are explained below.</p></div>
+<nav aria-label="Sections"><ol><li><a href="#developer-and-contact">Developer and contact</a></li><li><a href="#information-kept-on-your-phone">Information kept on your phone</a></li><li><a href="#permissions-and-why-they-are-used">Permissions and why they are used</a></li><li><a href="#third-parties">Third parties</a></li><li><a href="#sharing-and-export">Sharing and export</a></li><li><a href="#retention-and-deletion">Retention and deletion</a></li><li><a href="#security">Security</a></li><li><a href="#children">Children</a></li><li><a href="#your-rights">Your rights</a></li><li><a href="#changes">Changes</a></li></ol></nav>
+<section id="developer-and-contact"><h2>Developer and contact</h2>
+<p>Yakıt Hesabı is developed by Semi Avcı. For privacy questions and requests: <span class="contact">semiavci9611@gmail.com</span></p></section>
+<section id="information-kept-on-your-phone"><h2>Information kept on your phone</h2>
+<p>This information stays in the app's database on the phone. Android's automatic cloud backup is turned off for this app.</p>
+<ul><li>Vehicle details: name, make, model, model year, fuel type, tank, LPG tank and battery capacity; optionally the number plate. The plate is only used on the phone to match a receipt to the right vehicle.</li><li>Fill-up and charging records: date, fuel or energy type, quantity, amount, odometer reading, station name.</li><li>Trip records, only if you start one: GPS location points, speed, location accuracy, distance, duration and driving score.</li><li>If you bought Pro: the token or transaction ID issued by Google Play or the App Store to recognise the purchase.</li></ul></section>
+<section id="permissions-and-why-they-are-used"><h2>Permissions and why they are used</h2>
+
+<ul><li>Location (precise and approximate, Android): only while a trip you started is being recorded. It stops when you finish. No background location permission is requested; a notification is shown while recording. Trip recording is not offered on iOS in this version.</li><li>Camera and photos: to read a fuel receipt or the odometer. The text in the photo and the receipt's QR code are read on the phone; the photo is neither stored nor sent, and the app's temporary copy is deleted after reading. The recognised text is not saved.</li><li>Notifications (Android 13 and later ask for permission): for local notifications scheduled on the phone when maintenance and reminders you set are coming up. We ask when you save your first reminder; without it, reminders only appear in the app. Notifications are not sent from a server and their content stays on the phone.</li><li>Internet: for the Google Play update check, purchases and the ML Kit metrics described below. When you open the source of a tip, the page opens in your browser.</li><li>Google Play or App Store billing: so that you can buy Pro.</li></ul></section>
+<section id="third-parties"><h2>Third parties</h2>
+<p>Route and stop planning is optional. Addresses you type in the place search are sent to Photon, the coordinates chosen for the driving route to OSRM, and the route's coordinates for the station search to the Overpass service (overpass-api.de or maps.mail.ru). Range and reserve are calculated on the device.</p>
+<p>On Android, when the app opens it checks Google Play for a new version. For this check Play processes device information, the app version and the list of installed modules and asset packs. If you choose to open Google Maps on the trip estimate screen, the origin and destination you typed are passed to Google to get directions.</p>
+<p>Google Play / App Store: if you buy Pro, payment is handled by your device's store; your card details never reach the app. The app only keeps the purchase token or transaction ID on the phone and asks the store for the purchase status. The privacy policy of the store concerned applies.</p>
+<p>Google Drive backup is optional. If you choose a Google account and grant permission, the app accesses only its own app data area to upload and read back backups. The app does not add its own password encryption to Drive backups; their security depends on your Google account and Google Drive protections. Each backup is a separate file; you can delete the app data in your Google account. Your Google account and Drive use are subject to Google's policies.</p>
+<p>Google ML Kit (Android receipt and odometer reading): text and QR code recognition runs on the phone; receipt and odometer images, recognised text and QR content are not sent. ML Kit sends diagnostic and usage metrics to Google: device information (manufacturer, model, OS version), app information (package name, version), an installation identifier not intended to identify a person or device, performance metrics, and settings such as image format and resolution. Google states that it sends this data encrypted over HTTPS and does not share it with third parties. Receipt and odometer reading is not offered on iOS in this version.</p>
+<p>Apart from these there is no advertising, analytics or tracking service.</p></section>
+<section id="sharing-and-export"><h2>Sharing and export</h2>
+<p>Your records leave the phone only when you want them to: when you export a CSV or create a backup file, you choose where the file goes (e.g. Google Drive, e-mail, a folder). The trip CSV and backup files contain location tracks; keep them somewhere you trust.</p>
+<p>The maintenance record (PDF) and the trip cost share are prepared on the phone and go only to the app or person you pick in the share sheet. The temporary copy of the PDF is deleted after sharing.</p>
+<p>The content of new manually exported backup files is encrypted with a password you set. The password and the encryption key are not saved or sent to the developer. If you forget the password, the encrypted backup cannot be opened. Drive backups do not ask for a separate password. Previously created unencrypted JSON backups and CSV files are readable text; making a new backup does not encrypt old files.</p>
+<p>If you turn on automatic backup, the app writes an encrypted backup file to a folder you choose on days your records change and keeps the newest five. For this, the encryption key derived from your password is stored only on this phone, in the app's own database; the password itself is not saved. The files are not sent to the developer. If the folder you choose syncs with a cloud service, the files are subject to that service's terms. Turning off automatic backup or deleting all data removes the key; files in the folder are not deleted.</p></section>
+<section id="retention-and-deletion"><h2>Retention and deletion</h2>
+<p>Records stay on the phone until you delete them. You can delete a single record, a vehicle with its records, or everything via Settings → &quot;Delete all data&quot;. Uninstalling the app also deletes all local records. Backup and CSV files you created stay where you saved them, under your control.</p>
+<p>The developer keeps none of your vehicle, fill-up or trip records. A Pro purchase record stays with the store account you bought it from. If you contact the developer by e-mail, the contact details and message you send are used only to answer your request.</p></section>
+<section id="security"><h2>Security</h2>
+<p>Records are kept in the area of the phone reserved for this app; other apps cannot access them. We recommend protecting your phone with a screen lock.</p></section>
+<section id="children"><h2>Children</h2>
+<p>The app is not directed at children and does not knowingly collect information from children.</p></section>
+<section id="your-rights"><h2>Your rights</h2>
+<p>Because your personal information is not transferred to the developer, you can view, correct and delete it directly in the app. For questions and requests under applicable data protection law (such as the GDPR or Turkey's Law No. 6698 on the Protection of Personal Data), write to the contact address above.</p></section>
+<section id="changes"><h2>Changes</h2>
+<p>If this policy changes, the current version is published on this page and in the app; the date of the update is shown at the top. If the translations differ, the Turkish text prevails.</p></section>
+<footer>Yakıt Hesabı · Semi Avcı · <span class="contact">semiavci9611@gmail.com</span></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Datenschutzerklärung der App Yakıt Hesabı.">
+<title>Yakıt Hesabı Datenschutzerklärung</title>
+<style>
+/* One reading column; the app's own greens, the phone's system typeface. */
+:root {
+  --ground: #F4F6F2; --paper: #FFFFFF; --ink: #17342A; --muted: #5E6B63; --line: #DCE3D8;
+  --green: #22674D; --deep: #163E2E; --lime: #DBED9B; --on-deep: #D3DED5;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --ground: #0F1A15; --paper: #16241D; --ink: #E5EEE7; --muted: #9DAEA3; --line: #284034;
+  --green: #8FD1A9; --deep: #1D3A2D; --lime: #DBED9B; --on-deep: #C4D3C8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --ground: #0F1A15; --paper: #16241D; --ink: #E5EEE7; --muted: #9DAEA3; --line: #284034;
+  --green: #8FD1A9; --deep: #1D3A2D; --lime: #DBED9B; --on-deep: #C4D3C8; color-scheme: dark }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--font); font-size: 1rem; line-height: 1.65; padding-inline: 16px }
+main { max-width: 42rem; margin: 0 auto; padding-block: 2.5rem 3rem; display: grid; gap: 2rem }
+header { display: grid; gap: .75rem }
+.mark { display: flex; align-items: center; gap: .6rem; font-weight: 800; letter-spacing: -.02em; font-size: 1.15rem }
+.mark span { color: var(--green) }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; letter-spacing: -.03em; text-wrap: balance }
+.meta { margin: 0; color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums }
+.summary { background: var(--deep); color: var(--on-deep); border-radius: 1.25rem; padding: 1.5rem; display: grid; gap: .5rem }
+.summary h2 { margin: 0; color: var(--lime); font-size: .75rem; letter-spacing: .14em; text-transform: uppercase }
+.summary p { margin: 0; font-size: 1.1rem; line-height: 1.6; color: #FFFFFF }
+nav ol { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .4rem }
+nav a { display: inline-block; padding: .3rem .7rem; border: 1px solid var(--line); border-radius: 999px; color: var(--green); text-decoration: none; font-size: .85rem; background: var(--paper) }
+nav a:hover, nav a:focus-visible { border-color: var(--green) }
+section { display: grid; gap: .6rem; scroll-margin-top: 1rem }
+h2 { margin: 0; font-size: 1.2rem; letter-spacing: -.01em; text-wrap: balance }
+p { margin: 0; max-width: 65ch }
+ul { margin: 0; padding-left: 1.2rem; display: grid; gap: .45rem; max-width: 65ch }
+li::marker { color: var(--green) }
+.contact { font-weight: 600; user-select: all; overflow-wrap: anywhere }
+.english { border-top: 1px solid var(--line); padding-top: 1.5rem; display: grid; gap: .5rem; color: var(--muted) }
+.english h2 { color: var(--ink); font-size: 1rem }
+.languages { margin: 0; display: flex; gap: .75rem; font-size: .9rem }
+.languages a { color: var(--green) }
+.languages [aria-current] { color: var(--ink); font-weight: 700; text-decoration: none }
+footer { color: var(--muted); font-size: .85rem }
+a:focus-visible { outline: 2px solid var(--green); outline-offset: 2px }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="mark"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#163E2E"/><path d="M14 5c3.6 4.6 6 8 6 11a6 6 0 0 1-12 0c0-3 2.4-6.4 6-11z" fill="#DBED9B"/></svg><div>yakıt<span>hesabı</span></div></div>
+  <p class="languages"><a href="../" hreflang="tr" lang="tr">Türkçe</a><a href="../en/" hreflang="en" lang="en">English</a><a href="./" hreflang="de" lang="de" aria-current="page">Deutsch</a></p>
+  <h1>Datenschutzerklärung</h1>
+  <p class="meta">Zuletzt aktualisiert: 5. Dezember 2026 · App-Version 0.16.0 · Android</p>
+</header>
+<div class="summary"><h2>Kurz gesagt</h2><p>Yakıt Hesabı zeigt keine Werbung. Fahrzeug-, Tank-, Lade-, Kosten- und Fahrtdaten werden auf deinem Telefon gespeichert; wenn du möchtest, kannst du eine Sicherung in dein Google-Drive-Konto hochladen. Deine Daten werden nicht an den Entwickler gesendet. Die Diagnose- und Nutzungsmesswerte der Android-Fotoerkennung sind unten beschrieben.</p></div>
+<nav aria-label="Abschnitte"><ol><li><a href="#entwickler-und-kontakt">Entwickler und Kontakt</a></li><li><a href="#auf-deinem-telefon-gespeicherte-daten">Auf deinem Telefon gespeicherte Daten</a></li><li><a href="#berechtigungen-und-ihr-zweck">Berechtigungen und ihr Zweck</a></li><li><a href="#drittanbieter">Drittanbieter</a></li><li><a href="#teilen-und-exportieren">Teilen und Exportieren</a></li><li><a href="#speicherdauer-und-loschung">Speicherdauer und Löschung</a></li><li><a href="#sicherheit">Sicherheit</a></li><li><a href="#kinder">Kinder</a></li><li><a href="#deine-rechte">Deine Rechte</a></li><li><a href="#anderungen">Änderungen</a></li></ol></nav>
+<section id="entwickler-und-kontakt"><h2>Entwickler und Kontakt</h2>
+<p>Yakıt Hesabı wird von Semi Avcı entwickelt. Für Fragen und Anfragen zum Datenschutz: <span class="contact">semiavci9611@gmail.com</span></p></section>
+<section id="auf-deinem-telefon-gespeicherte-daten"><h2>Auf deinem Telefon gespeicherte Daten</h2>
+<p>Diese Daten bleiben in der Datenbank der App auf dem Telefon. Die automatische Cloud-Sicherung von Android ist für diese App ausgeschaltet.</p>
+<ul><li>Fahrzeugdaten: Name, Marke, Modell, Baujahr, Kraftstoffart, Tank-, LPG-Tank- und Akkugröße; optional das Kennzeichen. Das Kennzeichen wird nur auf dem Telefon verwendet, um einen Beleg dem richtigen Fahrzeug zuzuordnen.</li><li>Tank- und Ladevorgänge: Datum, Kraftstoff- oder Energieart, Menge, Betrag, Kilometerstand, Name der Tankstelle.</li><li>Fahrten, nur wenn du sie startest: GPS-Standortpunkte, Geschwindigkeit, Standortgenauigkeit, Strecke, Dauer und Fahrbewertung.</li><li>Wenn du Pro gekauft hast: das von Google Play oder dem App Store ausgegebene Token bzw. die Transaktions-ID, um den Kauf zu erkennen.</li></ul></section>
+<section id="berechtigungen-und-ihr-zweck"><h2>Berechtigungen und ihr Zweck</h2>
+
+<ul><li>Standort (genau und ungefähr, Android): nur während eine von dir gestartete Fahrt aufgezeichnet wird. Er endet, wenn du fertig bist. Es wird keine Standortberechtigung im Hintergrund angefordert; während der Aufzeichnung ist eine Benachrichtigung sichtbar. Die Fahrtaufzeichnung wird in dieser Version unter iOS nicht angeboten.</li><li>Kamera und Fotos: zum Lesen eines Tankbelegs oder des Kilometerzählers. Der Text im Foto und der QR-Code des Belegs werden auf dem Telefon gelesen; das Foto wird weder gespeichert noch gesendet, die temporäre Kopie der App wird nach dem Lesen gelöscht. Der erkannte Text wird nicht gespeichert.</li><li>Benachrichtigungen (ab Android 13 mit Berechtigung): für lokale, auf dem Telefon geplante Benachrichtigungen, wenn von dir angelegte Wartungen und Erinnerungen fällig werden. Wir fragen, wenn du deine erste Erinnerung speicherst; ohne Berechtigung erscheinen Erinnerungen nur in der App. Benachrichtigungen kommen nicht von einem Server, ihr Inhalt bleibt auf dem Telefon.</li><li>Internet: für die Update-Prüfung über Google Play, Käufe und die unten beschriebenen ML-Kit-Messwerte. Wenn du die Quelle eines Tipps öffnest, wird die Seite in deinem Browser geöffnet.</li><li>Abrechnung über Google Play oder den App Store: damit du Pro kaufen kannst.</li></ul></section>
+<section id="drittanbieter"><h2>Drittanbieter</h2>
+<p>Die Routen- und Stoppplanung ist optional. In der Ortssuche eingegebene Adressen werden an Photon gesendet, die für die Fahrstrecke gewählten Koordinaten an OSRM und die Koordinaten der Strecke für die Tankstellensuche an den Overpass-Dienst (overpass-api.de oder maps.mail.ru). Reichweite und Reserve werden auf dem Gerät berechnet.</p>
+<p>Unter Android prüft die App beim Öffnen über Google Play, ob eine neue Version vorliegt. Dabei verarbeitet Play Geräteinformationen, die App-Version und die Liste der installierten Module und Asset-Pakete. Wenn du auf dem Bildschirm zur Fahrtkostenschätzung Google Maps öffnest, werden der eingegebene Start- und Zielort an Google übermittelt, um eine Route zu erhalten.</p>
+<p>Google Play / App Store: Wenn du Pro kaufst, wickelt der Store deines Geräts die Zahlung ab; deine Kartendaten erreichen die App nicht. Die App speichert nur das Kauf-Token bzw. die Transaktions-ID auf dem Telefon und fragt den Kaufstatus beim Store ab. Es gilt die Datenschutzerklärung des jeweiligen Stores.</p>
+<p>Die Google-Drive-Sicherung ist optional. Wenn du ein Google-Konto wählst und die Berechtigung erteilst, greift die App nur auf ihren eigenen App-Datenbereich zu, um Sicherungen hochzuladen und zurückzulesen. Die App verschlüsselt Drive-Sicherungen nicht zusätzlich mit einem Passwort; ihre Sicherheit hängt von deinem Google-Konto und den Schutzmaßnahmen von Google Drive ab. Jede Sicherung ist eine eigene Datei; du kannst die App-Daten in deinem Google-Konto löschen. Für dein Google-Konto und die Drive-Nutzung gelten die Richtlinien von Google.</p>
+<p>Google ML Kit (Beleg- und Kilometerstandserkennung unter Android): Text- und QR-Code-Erkennung laufen auf dem Telefon; Beleg- und Tachobilder, erkannter Text und QR-Inhalte werden nicht gesendet. ML Kit sendet Diagnose- und Nutzungsmesswerte an Google: Geräteinformationen (Hersteller, Modell, Betriebssystemversion), App-Informationen (Paketname, Version), eine Installationskennung, die nicht zur Identifizierung einer Person oder eines Geräts dient, Leistungsmesswerte sowie Einstellungen wie Bildformat und Auflösung. Google gibt an, diese Daten verschlüsselt über HTTPS zu senden und nicht an Dritte weiterzugeben. Die Beleg- und Kilometerstandserkennung wird in dieser Version unter iOS nicht angeboten.</p>
+<p>Darüber hinaus gibt es keine Werbe-, Analyse- oder Tracking-Dienste.</p></section>
+<section id="teilen-und-exportieren"><h2>Teilen und Exportieren</h2>
+<p>Deine Daten verlassen das Telefon nur, wenn du es möchtest: Wenn du eine CSV-Datei exportierst oder eine Sicherungsdatei erstellst, wählst du, wohin die Datei geht (z. B. Google Drive, E-Mail, ein Ordner). Die Fahrten-CSV und Sicherungsdateien enthalten Standortverläufe; bewahre sie an einem vertrauenswürdigen Ort auf.</p>
+<p>Das Wartungsheft (PDF) und die geteilte Fahrtkostenrechnung werden auf dem Telefon erstellt und gehen nur an die App oder Person, die du im Teilen-Dialog auswählst. Die temporäre Kopie der PDF wird nach dem Teilen gelöscht.</p>
+<p>Der Inhalt neuer, manuell exportierter Sicherungsdateien wird mit einem von dir festgelegten Passwort verschlüsselt. Passwort und Schlüssel werden weder gespeichert noch an den Entwickler gesendet. Wenn du das Passwort vergisst, lässt sich die verschlüsselte Sicherung nicht öffnen. Für Drive-Sicherungen wird kein eigenes Passwort verlangt. Früher erstellte unverschlüsselte JSON-Sicherungen und CSV-Dateien sind lesbarer Text; eine neue Sicherung verschlüsselt alte Dateien nicht.</p>
+<p>Wenn du die automatische Sicherung einschaltest, schreibt die App an Tagen, an denen sich deine Daten ändern, eine verschlüsselte Sicherungsdatei in einen von dir gewählten Ordner und behält die fünf neuesten. Dafür wird der aus deinem Passwort abgeleitete Schlüssel nur auf diesem Telefon in der Datenbank der App gespeichert; das Passwort selbst wird nicht gespeichert. Die Dateien werden nicht an den Entwickler gesendet. Wird der gewählte Ordner mit einem Cloud-Dienst synchronisiert, gelten für die Dateien dessen Bedingungen. Das Ausschalten der automatischen Sicherung oder das Löschen aller Daten entfernt den Schlüssel; die Dateien im Ordner werden nicht gelöscht.</p></section>
+<section id="speicherdauer-und-loschung"><h2>Speicherdauer und Löschung</h2>
+<p>Die Daten bleiben auf dem Telefon, bis du sie löschst. Du kannst einen einzelnen Eintrag, ein Fahrzeug samt Einträgen oder über Einstellungen → „Alle Daten löschen“ alles löschen. Auch das Deinstallieren der App löscht alle lokalen Daten. Von dir erstellte Sicherungs- und CSV-Dateien bleiben dort, wo du sie gespeichert hast, unter deiner Kontrolle.</p>
+<p>Beim Entwickler werden keine Fahrzeug-, Tank- oder Fahrtdaten gespeichert. Ein Pro-Kauf bleibt in dem Store-Konto, mit dem du gekauft hast. Wenn du den Entwickler per E-Mail kontaktierst, werden deine Kontaktdaten und deine Nachricht nur zur Beantwortung deiner Anfrage verwendet.</p></section>
+<section id="sicherheit"><h2>Sicherheit</h2>
+<p>Die Daten liegen im für diese App reservierten Bereich des Telefons; andere Apps haben keinen Zugriff. Wir empfehlen, dein Telefon mit einer Displaysperre zu schützen.</p></section>
+<section id="kinder"><h2>Kinder</h2>
+<p>Die App richtet sich nicht an Kinder und erhebt wissentlich keine Daten von Kindern.</p></section>
+<section id="deine-rechte"><h2>Deine Rechte</h2>
+<p>Da deine personenbezogenen Daten nicht an den Entwickler übertragen werden, kannst du sie direkt in der App einsehen, berichtigen und löschen. Für Fragen und Anfragen nach geltendem Datenschutzrecht (etwa der DSGVO oder dem türkischen Datenschutzgesetz Nr. 6698) schreibe an die oben genannte Kontaktadresse.</p></section>
+<section id="anderungen"><h2>Änderungen</h2>
+<p>Wenn sich diese Erklärung ändert, wird die aktuelle Fassung auf dieser Seite und in der App veröffentlicht; das Datum der Aktualisierung steht oben. Bei Abweichungen zwischen den Übersetzungen gilt der türkische Text.</p></section>
+<footer>Yakıt Hesabı · Semi Avcı · <span class="contact">semiavci9611@gmail.com</span></footer>
+</main>
+</body>
+</html>
